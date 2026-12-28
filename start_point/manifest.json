@@ -8,7 +8,7 @@
     "Test::Unit",
     "3.7.5"
   ],
-  "image_name": "ghcr.io/cyber-dojo-languages/ruby_test_unit:3811feb@sha256:30334cdb4c4cd49be63b9ad6e3284b3f56e081848b81b67a8cc3de56fa317627",
+  "image_name": "ghcr.io/cyber-dojo-languages/ruby_test_unit:3811feb@sha256:b348af2cf63179f1e236375cb15ea1bdee25ec79aed4808ea8c90e4fef06b0f2",
   "visible_filenames": [
     "test_hiker.rb",
     "hiker.rb",

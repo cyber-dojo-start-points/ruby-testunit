@@ -1,14 +1,14 @@
 {
-  "display_name": "Ruby 4.0.10, Test::Unit 3.7.5",
+  "display_name": "Ruby 4.1.0, Test::Unit 3.8.0",
   "language": [
     "Ruby",
-    "4.0.10"
+    "4.1.0"
   ],
   "test_framework": [
     "Test::Unit",
-    "3.7.5"
+    "3.8.0"
   ],
-  "image_name": "ghcr.io/cyber-dojo-languages/ruby_test_unit:3811feb@sha256:b348af2cf63179f1e236375cb15ea1bdee25ec79aed4808ea8c90e4fef06b0f2",
+  "image_name": "ghcr.io/cyber-dojo-languages/ruby_test_unit:d6cfa9b@sha256:2130378e21eb8cffe4a511b66936016ab7c9317c38ef51afb39709e8297c58a0",
   "visible_filenames": [
     "test_hiker.rb",
     "hiker.rb",
